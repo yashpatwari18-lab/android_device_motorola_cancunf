@@ -21,7 +21,7 @@ PRODUCT_DEVICE := cancunf
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
 PRODUCT_MODEL := moto g54 5G
-RR_MAINTAINER := Yash Patwari
+RR_MAINTAINER := Yash & Arnab
 WITH_GMS := true
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
