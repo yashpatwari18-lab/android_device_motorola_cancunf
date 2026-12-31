@@ -15,8 +15,7 @@ $(call inherit-product, device/motorola/cancunf/device.mk)
 # Inherit some common PixelOS stuff.
 TARGET_SUPPORTS_QUICK_TAP := false
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
-WITH_GMS := true
-$(call inherit-product, vendor/gms/gms_full.mk)
+$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
 TARGET_SCREEN_WIDTH := 1080
 
 PRODUCT_NAME := lineage_cancunf
@@ -31,3 +30,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceName=cancunf \
     BuildDesc="cancunf_g_sysq-user 15 V1TDS35H.83-20-5-14 24971a-330658 release-keys" \
     BuildFingerprint=motorola/cancunf_g_sysq/cancunf:15/V1TDS35H.83-20-5-14/24971a-330658:user/release-keys
+
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.crdroid.maintainer=Yash
